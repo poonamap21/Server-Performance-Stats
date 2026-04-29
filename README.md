@@ -75,3 +75,7 @@ The script displays color-formatted sections with:
 - The script uses `top -bn1` to get instantaneous CPU usage
 - Memory and disk calculations include percentage metrics
 - Process listings are limited to top 5 for readability
+
+
+## Project URL
+Find the project requirements here: https://roadmap.sh/projects/server-stats
